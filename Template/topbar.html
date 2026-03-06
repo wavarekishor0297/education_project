@@ -1,0 +1,26 @@
+      
+      {% load static %}
+      <div class="header-top">
+	  			<div class="container">
+                    
+			  		<div class="row">
+                     {% if top_data %}
+                       
+			  			<div class="col-lg-6 col-sm-6 col-8 header-top-left no-padding">
+			  				<ul>
+								<li><a href="{{top_data.f_link}}"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="{{top_data.t_link}}"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="{{top_data.br_link}}"><i class="fa fa-dribbble"></i></a></li>
+								<li><a href="{{top_data.be_link}}"><i class="fa fa-behance"></i></a></li>
+			  				</ul>			
+			  			</div>
+			  			<div class="col-lg-6 col-sm-6 col-4 header-top-right no-padding">
+			  				<a href="tel:+953 012 3654 896"><span class="lnr lnr-phone-handset"></span> <span class="text">+91{{top_data.top_no}}</span></a>
+			  				<a href="https://preview.colorlib.com/cdn-cgi/l/email-protection#dba8aeababb4a9af9bb8b4b7b4a9b7b2b9f5b8b4b6"><span class="lnr lnr-envelope"></span> <span class="text"><span class="__cf_email__" data-cfemail="75060005051a070135161a191a07191c175b161a18">[my_email:{{top_data.top_email}}]</span></span></a>			
+			  			</div>
+                         {% endif %}	
+			  		</div>
+                   		  					
+	  			</div>
+			</div>
+            
